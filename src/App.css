@@ -1,0 +1,4 @@
+/* disable eye icon to microsoft edge */
+input::-ms-reveal {
+  display: none;
+}
